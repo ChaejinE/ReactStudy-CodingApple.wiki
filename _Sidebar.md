@@ -1,3 +1,3 @@
 # 🥸 Study Contents
 ---
-- [localStorage]()
+## 🏆 [localStorage]()

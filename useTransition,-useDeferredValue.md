@@ -12,7 +12,7 @@ let a = new Array(10000).fill(0)l;
 function App() {
   let [ name, setName ] = useState('');
   let [ isPending, startTransition ] = useTransition();
-  let state = useDeferredValue(state)
+  let state = useDeferredValue(name)
 
   return (
     <div className="App>

@@ -14,7 +14,7 @@ import { lazy, Suspense } from 'react'
 const Detail = lazy(() => import('./routs/Detil.js'));
 const Cart = lazy(() => import('./routs/Cart.js'));
 
-...js
+...
    <Suspense fallback={<div>로딩중</div>}>
      <Route ...
         <Detail shoes={shoes}/>
